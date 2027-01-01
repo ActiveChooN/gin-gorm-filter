@@ -47,7 +47,7 @@ jobs:
       run: go vet ./...
 
     - name: Run go lint
-      uses: golangci/golangci-lint-action@v9
+      uses: golangci/golangci-lint-action@v10
       with:
         version: v2.12.2
 
